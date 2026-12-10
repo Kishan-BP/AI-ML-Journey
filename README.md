@@ -1,23 +1,34 @@
 
 # AI/ML Journey 🚀
 
-Welcome to my journey of learning Artificial Intelligence and Machine Learning through practical projects.
+My journey of learning Artificial Intelligence and Machine Learning through practical projects.
 
 ## About Me
 - Branch: Artificial Intelligence and Machine Learning
 - Goal: Build practical AI/ML projects and develop strong programming skills.
+- Graduation target: 2029
 
 ## Projects
 
 ### 001. Student Grading System
-A Python program that accepts student marks, calculates the total and average, assigns grades, and validates input.
+A Python program that accepts student marks, calculates total and average, assigns grades, and validates input.
 
-**Concepts learned:**
-- Variables and data types
-- User input and type conversion
-- Arithmetic and logical operators
-- Conditional statements
-- Input validation
+**Concepts:** Variables, data types, input, operators, conditionals, input validation.
+
+**Run:**
+```bash
+python main.py
+```
+
+### 002. Number Guessing Game
+An interactive game where players guess a randomly generated number with difficulty levels and limited attempts.
+
+**Concepts:** Loops, conditionals, random module, Boolean variables, break, user input.
+
+**Run:**
+```bash
+python main.py
+```
 
 ## Technologies
 - Python
@@ -26,5 +37,4 @@ A Python program that accepts student marks, calculates the total and average, a
 - VS Code
 
 ## Learning in Progress
-Currently learning Python fundamentals and building projects.
-
+Currently learning Python fundamentals and building practical projects.
