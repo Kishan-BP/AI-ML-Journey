@@ -30,6 +30,23 @@ An interactive game where players guess a randomly generated number with difficu
 python main.py
 ```
 
+### 003. Interactive Python Calculator
+
+A command-line calculator that allows users to perform addition, subtraction, multiplication and division.
+
+**Features:**
+- Four mathematical operations
+- User-selected operations
+- Division-by-zero protection
+- Invalid-choice handling
+
+**Concepts:** Functions, parameters, return values, conditional statements, user input and error prevention.
+
+**Run:**
+```bash
+python main.py
+```
+
 ## Technologies
 - Python
 - Git
